@@ -4,7 +4,7 @@ Note: This document is incomplete, feel free to improve it.
 
 ***
 
-    char[5]		Version of the game, should be '1.3'
+    char[4]		Version of the game, should be '1.3'
     char[13]	Tileset filename
 	char[13]	Background filename
 	char[13]	Music filename

@@ -1,6 +1,6 @@
 This page documents the level format of Pekka Kana version 1.3.
 
-Note: This document is incomplete, feel free to improve it.
+**Note:** This document is incomplete, feel free to improve it.
 
 ***
 
@@ -27,3 +27,16 @@ Note: This document is incomplete, feel free to improve it.
 	
 	char[MAX_PROTOTYPES][13] The names of the sprite in the level (MAX_PROTOTYPES = 100)
 	boolean[256 * 224] edges? Not sure what this does
+
+### Weather effects: ###
+	Normal		= 0
+	Rain		= 1
+	Leaves		= 2
+	Rain/Leaves	= 3
+	Snow		= 4
+
+### Scrolling types: ###
+    Static			= 0
+    Vertical		= 1
+    Horizontal		= 2
+    Vertical & Horizontal	= 3

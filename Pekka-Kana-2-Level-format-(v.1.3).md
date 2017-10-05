@@ -1,8 +1,8 @@
-# Pekka Kana 2 Level format (v.1.3): #
-
 This page documents the level format of Pekka Kana version 1.3.
-***
+
 Note: This document is incomplete, feel free to improve it.
+
+***
 
     char[5]		Version of the game, should be '1.3'
     char[13]	Tileset filename
